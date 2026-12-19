@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Backend/TaskManagement.API/TaskManagement.API.csproj" />
+  <Project Path="Backend/TaskManagement.Business/TaskManagement.Business.csproj" />
+  <Project Path="Backend/TaskManagement.Repository/TaskManagement.Repository.csproj" />
+  <Project Path="Backend/TaskManagement.Shared/TaskManagement.Shared.csproj" />
+</Solution>

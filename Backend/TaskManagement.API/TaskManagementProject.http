@@ -1,0 +1,33 @@
+@baseUrl = http://localhost:5069
+@accessToken = paste-access-token-here
+@refreshToken = paste-refresh-token-here
+
+### Log in
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "password": "replace-with-your-password"
+}
+
+### Refresh the access token
+POST {{baseUrl}}/api/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+### List projects
+GET {{baseUrl}}/api/projects?pageNumber=1&pageSize=20
+Authorization: Bearer {{accessToken}}
+
+### List team members
+GET {{baseUrl}}/api/teammembers?pageNumber=1&pageSize=20
+
+### Filter work items
+GET {{baseUrl}}/api/workitems?pageNumber=1&pageSize=20&status=Pending
+
+### Project work-item summary
+GET {{baseUrl}}/api/workitems/1/summary

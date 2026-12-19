@@ -1,0 +1,21 @@
+# .NET build files
+bin/
+obj/
+.vs/
+*.csproj.user
+*.suo
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+secrets.json
+
+# Logs
+*.log
